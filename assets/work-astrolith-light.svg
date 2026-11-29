@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 256" width="432" height="256" role="img" aria-label="Astrolith — Native desktop editor for Astro">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes caret { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .caret { animation: caret 1.1s step-end infinite; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="432" height="256" rx="8" fill="#eff1f5"/>
+  <rect x="0.5" y="0.5" width="431" height="255" rx="8" fill="none" stroke="#bcc0cc" stroke-width="1"/>
+
+  <!-- Miniature authentic Astrolith app window (modeled directly on astro.png!) -->
+  <rect x="12" y="12" width="408" height="162" rx="5" fill="#ffffff" stroke="#bcc0cc" stroke-width="1"/>
+
+  <!-- Top calm toolbar -->
+  <path d="M12,17 a5,5 0 0 1 5,-5 h398 a5,5 0 0 1 5,5 v21 h-408 z" fill="#eff1f5"/>
+  <line x1="12" y1="38" x2="420" y2="38" stroke="#ccd0da" stroke-width="1"/>
+
+  <!-- Tiny folded ribbon mark + title -->
+  <polygon points="24,30 28.5,20 33,30 30.2,30 28.5,26 26.8,30" fill="#4c4f69"/>
+  <text x="39" y="28.5" class="sans" font-size="9.5" font-weight="600" fill="#4c4f69">Astrolith</text>
+  <text x="84" y="28.5" class="sans" font-size="9" fill="#8c8fa1">maredevi.moe</text>
+
+  <!-- Soft neutral segmented control: Writing | Build | Preview (exact astro.png feel) -->
+  <rect x="160" y="16.5" width="132" height="17.5" rx="5" fill="#e6e9ef" stroke="#ccd0da" stroke-width="0.8"/>
+  <rect x="162" y="18.2" width="46" height="14" rx="3.8" fill="#ffffff"/>
+  <text x="185" y="28" text-anchor="middle" class="sans" font-size="8.6" font-weight="600" fill="#4c4f69">Writing</text>
+  <text x="228" y="28" text-anchor="middle" class="sans" font-size="8.6" fill="#6c6f85">Build</text>
+  <text x="268" y="28" text-anchor="middle" class="sans" font-size="8.6" fill="#6c6f85">Preview</text>
+
+  <!-- Document sub-bar -->
+  <line x1="12" y1="58" x2="420" y2="58" stroke="#ccd0da" stroke-width="0.8"/>
+  <text x="24" y="51" class="mono" font-size="8.5" fill="#4c4f69">sakuranouta.md</text>
+  <text x="108" y="51" class="mono" font-size="8.5" fill="#9ca0b0">│  note</text>
+  <circle cx="364" cy="48" r="2.6" fill="#40a02b"/>
+  <text x="371" y="51" class="sans" font-size="8.5" fill="#40a02b">Saved</text>
+
+  <!-- Airy, generous-whitespace centered writing canvas (exact astro.png serenity!) -->
+  <rect class="caret" x="76" y="75" width="1.5" height="18" fill="#179299"/>
+  <text x="80" y="89" class="sans" font-size="16" font-weight="600" fill="#4c4f69">画笔 · 樱花 · 跨越千年的美学殉道</text>
+
+  <text x="78" y="111" class="sans" font-size="9.2" fill="#5c5f77">Open an existing Astro project and write directly in</text>
+  <text x="78" y="124" class="sans" font-size="9.2" fill="#5c5f77">its content collections. Your edits live in local files.</text>
+
+  <!-- Subtle blockquote line just like astro.png -->
+  <line x1="78" y1="139" x2="78" y2="156" stroke="#acb0be" stroke-width="1.6"/>
+  <text x="87" y="151" class="sans" font-size="9" fill="#8c8fa1">如果梯子触不到月亮，那么在梯子下相拥，亦是一种确幸。</text>
+
+  <!-- Clean footer metadata -->
+  <text x="16" y="203" class="sans" font-size="16.5" font-weight="700" fill="#4c4f69">Astrolith</text>
+  <text x="416" y="202" text-anchor="end" class="mono" font-size="10">
+    <tspan fill="#179299">Alpha</tspan><tspan dx="10" fill="#acb0be">·</tspan><tspan dx="10" fill="#6c6f85">Rust · Native</tspan>
+  </text>
+  <text x="16" y="224" class="sans" font-size="12.2" fill="#5c5f77">A native desktop editor for Astro sites</text>
+  <text x="16" y="242" class="mono" font-size="9.5" fill="#8c8fa1">Schema frontmatter · Content collections · Wayland &amp; X11</text>
+</svg>

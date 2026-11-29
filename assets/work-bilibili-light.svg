@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 256" width="432" height="256" role="img" aria-label="bilibili-tui — Terminal client for Bilibili">
+  <defs>
+    <clipPath id="dm-bar-light">
+      <rect x="111" y="131" width="300" height="20" rx="3"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes dm { 0% { transform: translateX(305px); } 100% { transform: translateX(-380px); } }
+      .dm-run { animation: dm 12s linear -3.5s infinite; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="432" height="256" rx="8" fill="#eff1f5"/>
+  <rect x="0.5" y="0.5" width="431" height="255" rx="8" fill="none" stroke="#bcc0cc" stroke-width="1"/>
+
+  <!-- Miniature authentic bilibili-tui screen (faithful to bili.png, zero overlapping text) -->
+  <rect x="12" y="12" width="408" height="162" rx="5" fill="#e6e9ef" stroke="#bcc0cc" stroke-width="1"/>
+
+  <!-- Left nav column -->
+  <line x1="102" y1="12" x2="102" y2="152" stroke="#bcc0cc" stroke-width="1"/>
+  <text x="24" y="30" class="mono" font-size="10" font-weight="700" fill="#ea76cb">Bilibili</text>
+  <text x="24" y="41" class="mono" font-size="8" font-style="italic" fill="#9ca0b0">TUI Client</text>
+  <line x1="20" y1="49" x2="94" y2="49" stroke="#ccd0da" stroke-width="1"/>
+
+  <rect x="18" y="56" width="78" height="18" rx="3" fill="#ccd0da"/>
+  <g class="mono" font-size="9">
+    <text x="26" y="68" fill="#ea76cb" font-weight="600">▸ 首页</text>
+    <text x="26" y="86" fill="#6c6f85">  动态</text>
+    <text x="26" y="103" fill="#6c6f85">  收藏夹</text>
+    <text x="26" y="120" fill="#6c6f85">  番剧</text>
+    <text x="26" y="137" fill="#9ca0b0">  设置</text>
+  </g>
+
+  <!-- Right feed area: top breadcrumb bar -->
+  <rect x="110" y="18" width="302" height="18" rx="3" fill="none" stroke="#bcc0cc" stroke-width="0.9"/>
+  <text x="119" y="30" class="mono" font-size="8.8">
+    <tspan fill="#ea76cb" font-weight="600">首页</tspan><tspan dx="8" fill="#6c6f85">首页推荐</tspan>
+  </text>
+  <text x="404" y="30" text-anchor="end" class="mono" font-size="8.2" fill="#9ca0b0">Latte</text>
+
+  <!-- Focused video row with crisp Teal border (exact bili.png!) -->
+  <rect x="110" y="41" width="302" height="44" rx="4" fill="#eff1f5" stroke="#179299" stroke-width="1.1"/>
+  <rect x="117" y="47" width="52" height="32" rx="2.5" fill="#ccd0da"/>
+  <polygon points="140,58 148,63 140,68" fill="#ea76cb" opacity="0.85"/>
+  <text x="177" y="59" class="sans" font-size="9.8" font-weight="600" fill="#4c4f69">把 B 站装进终端 · bilibili-tui</text>
+  <text x="177" y="73" class="mono" font-size="8.1">
+    <tspan fill="#8c8fa1">UP</tspan><tspan dx="4" fill="#ea76cb">MareDevi</tspan><tspan dx="8" fill="#6c6f85">▶ mpv</tspan><tspan dx="8" fill="#40a02b">04:11</tspan>
+  </text>
+
+  <!-- Second unfocused video row -->
+  <rect x="110" y="90" width="302" height="36" rx="4" fill="none" stroke="#bcc0cc" stroke-width="0.9"/>
+  <rect x="117" y="95" width="44" height="26" rx="2.5" fill="#ccd0da" opacity="0.72"/>
+  <text x="169" y="106" class="sans" font-size="9.2" fill="#5c5f77">F1 排位赛高燃瞬间 · 围场视角</text>
+  <text x="169" y="117" class="mono" font-size="7.8">
+    <tspan fill="#9ca0b0">▶ 7.4万  弹幕 310</tspan><tspan dx="10" fill="#40a02b">12:34</tspan>
+  </text>
+
+  <!-- Dedicated single-line scrolling danmaku ticker bar (zero overlap!) -->
+  <rect x="110" y="131" width="302" height="20" rx="3" fill="#eff1f5" stroke="#ccd0da" stroke-width="0.8"/>
+  <g clip-path="url(#dm-bar-light)" class="mono" font-size="8.4">
+    <text x="115" y="144" class="dm-run">
+      <tspan fill="#ea76cb">弹幕</tspan><tspan dx="8" fill="#4c4f69">2333333</tspan><tspan dx="18" fill="#179299">Rust + Ratatui 优雅</tspan><tspan dx="18" fill="#6c6f85">AUR · Nixpkgs 已收录</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom TUI keyhints bar inside screen -->
+  <text x="216" y="166" text-anchor="middle" class="mono" font-size="8.3">
+    <tspan fill="#8839ef">[↑/↓]</tspan><tspan dx="3" fill="#8c8fa1">选择</tspan>
+    <tspan dx="10" fill="#40a02b">[Enter]</tspan><tspan dx="3" fill="#8c8fa1">播放</tspan>
+    <tspan dx="10" fill="#8839ef">[/]</tspan><tspan dx="3" fill="#8c8fa1">搜索</tspan>
+    <tspan dx="10" fill="#8839ef">[r]</tspan><tspan dx="3" fill="#8c8fa1">刷新</tspan>
+  </text>
+
+  <!-- Clean footer metadata -->
+  <text x="16" y="203" class="sans" font-size="16.5" font-weight="700" fill="#4c4f69">bilibili-tui</text>
+  <text x="416" y="202" text-anchor="end" class="mono" font-size="10">
+    <tspan fill="#df8e1d" font-weight="600">★ 236</tspan><tspan dx="10" fill="#acb0be">·</tspan><tspan dx="10" fill="#6c6f85">Rust · Ratatui</tspan>
+  </text>
+  <text x="16" y="224" class="sans" font-size="12.2" fill="#5c5f77">把 B 站装进终端 — Terminal client for Bilibili</text>
+  <text x="16" y="242" class="mono" font-size="9.5" fill="#8c8fa1">Feeds · Bangumi · Live · Danmaku · AUR / Nixpkgs / Homebrew</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 40" width="210" height="40" role="img" aria-label="X @MareDevi">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="209" height="39" rx="6" fill="#eff1f5" stroke="#bcc0cc" stroke-width="1"/>
+  <text x="12" y="24" class="mono" font-size="10.2" font-weight="600" fill="#8839ef">[2]</text>
+  <text x="38" y="16.5" class="mono" font-size="8.6" fill="#8c8fa1">X</text>
+  <text x="38" y="30.5" class="mono" font-size="10.8" font-weight="600" fill="#4c4f69">@MareDevi</text>
+  <text x="197" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#179299">↗</text>
+</svg>
