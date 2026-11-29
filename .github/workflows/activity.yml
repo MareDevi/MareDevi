@@ -1,4 +1,4 @@
-name: Update Activity Heatmap
+name: Sync Activity & Blog Feed
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  update-activity:
+  sync-profile:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,18 +18,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate Sakura Activity Heatmap SVGs
+      - name: Update Activity Heatmap & Latest Blog Posts
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: MareDevi
+          BLOG_FEED_URL: https://www.maredevi.moe/feed.xml
+          BLOG_POST_LIMIT: "4"
         run: python3 scripts/update_activity.py
 
-      - name: Commit updated activity SVGs
+      - name: Commit updated profile assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity-dark.svg assets/activity-light.svg
+          git add README.md assets/activity-dark.svg assets/activity-light.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update activity heatmap [skip ci]"
+            git commit -m "chore: sync activity & latest blog posts [skip ci]"
             git push
           fi

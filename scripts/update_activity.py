@@ -8,15 +8,21 @@ with a zero-dependency fallback to public GitHub endpoints for local runs.
 from __future__ import annotations
 
 import datetime as dt
+import html
 import json
 import os
 import re
+import sys
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 USER = os.environ.get("GITHUB_USER", "MareDevi")
+BLOG_FEED_URL = os.environ.get("BLOG_FEED_URL", "https://www.maredevi.moe/feed.xml")
+BLOG_POST_LIMIT = int(os.environ.get("BLOG_POST_LIMIT", "4"))
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
+README = ROOT / "README.md"
 
 THEMES = {
     "dark": {
@@ -223,6 +229,67 @@ def build_svg(theme_name: str, days: list[tuple[str, int]], total_contribs: int,
 '''
 
 
+def fetch_blog_posts(url: str, limit: int = 4) -> list[tuple[str, str]]:
+    """Fetch latest (title, url) entries from an Atom or RSS feed."""
+    req = urllib.request.Request(url, headers={"User-Agent": "maredevi-profile-sync"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        raw = resp.read()
+
+    root = ET.fromstring(raw)
+    posts: list[tuple[str, str, str]] = []  # (sort_key, title, href)
+
+    atom_ns = {"atom": "http://www.w3.org/2005/Atom"}
+    atom_entries = root.findall("atom:entry", atom_ns)
+    if atom_entries:
+        for entry in atom_entries:
+            title = (entry.findtext("atom:title", default="", namespaces=atom_ns) or "").strip()
+            link_el = entry.find("atom:link[@rel='alternate']", atom_ns) or entry.find("atom:link", atom_ns)
+            href = link_el.attrib.get("href", "").strip() if link_el is not None else ""
+            date_str = (
+                entry.findtext("atom:updated", default="", namespaces=atom_ns)
+                or entry.findtext("atom:published", default="", namespaces=atom_ns)
+                or ""
+            ).strip()
+            if title and href:
+                posts.append((date_str, title, href))
+    else:
+        for item in root.findall("./channel/item"):
+            title = (item.findtext("title") or "").strip()
+            href = (item.findtext("link") or "").strip()
+            date_str = (item.findtext("pubDate") or "").strip()
+            if title and href:
+                posts.append((date_str, title, href))
+
+    if any(p[0] for p in posts):
+        posts.sort(key=lambda p: p[0], reverse=True)
+    return [(title, href) for _, title, href in posts[:limit]]
+
+
+def update_readme_blog(posts: list[tuple[str, str]]) -> bool:
+    """Replace the <!--START_SECTION:blog-->...<!--END_SECTION:blog--> block in README.md."""
+    if not posts or not README.exists():
+        return False
+
+    content = README.read_text(encoding="utf-8")
+    pattern = re.compile(
+        r"(<!--START_SECTION:blog-->).*?(<!--END_SECTION:blog-->)",
+        re.DOTALL,
+    )
+    if not pattern.search(content):
+        return False
+
+    links = " &nbsp;·&nbsp;\n    ".join(
+        f'<a href="{html.escape(href, quote=True)}">{html.escape(title)}</a>'
+        for title, href in posts
+    )
+    replacement = f"\\1\n    {links}\n    \\2"
+    updated = pattern.sub(replacement, content, count=1)
+    if updated != content:
+        README.write_text(updated, encoding="utf-8")
+        return True
+    return False
+
+
 def main() -> None:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
@@ -235,6 +302,13 @@ def main() -> None:
         svg = build_svg(mode, days, total_contribs, total_stars, repo_count)
         (ASSETS / f"activity-{mode}.svg").write_text(svg, encoding="utf-8")
     print(f"Generated Catppuccin Ratatui activity SVGs: {total_contribs} contributions, {total_stars} stars, {repo_count} repos")
+
+    try:
+        posts = fetch_blog_posts(BLOG_FEED_URL, BLOG_POST_LIMIT)
+        changed = update_readme_blog(posts)
+        print(f"Synced {len(posts)} blog posts from {BLOG_FEED_URL} (readme updated: {changed})")
+    except Exception as exc:
+        print(f"Warning: skipped blog feed sync ({exc})", file=sys.stderr)
 
 
 if __name__ == "__main__":

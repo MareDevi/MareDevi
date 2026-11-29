@@ -70,10 +70,12 @@
 <div align="center">
   <sub>
     <b>文记 / Notes</b> &nbsp;·&nbsp;
+    <!--START_SECTION:blog-->
     <a href="https://www.maredevi.moe/note/sakuranouta">画笔 · 樱花 · 跨越千年的美学殉道</a> &nbsp;·&nbsp;
-    <a href="https://www.maredevi.moe/note/rust-pin">Rust 中的 Pin</a> &nbsp;·&nbsp;
     <a href="https://www.maredevi.moe/note/rust">Rust 中的迭代器</a> &nbsp;·&nbsp;
-    <a href="https://www.maredevi.moe/note/2025">2025 总结</a>
+    <a href="https://www.maredevi.moe/note/2025">2025 总结</a> &nbsp;·&nbsp;
+    <a href="https://www.maredevi.moe/note/rust-pin">Rust 中的 Pin</a>
+    <!--END_SECTION:blog-->
   </sub>
   <br/>
   <sub>
