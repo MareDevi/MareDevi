@@ -8,52 +8,16 @@
 
 <br/>
 
-<a href="https://www.maredevi.moe/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dock/blog-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/dock/blog-light.svg">
-    <img alt="Blog — maredevi.moe" src="./assets/dock/blog-dark.svg" width="24%">
-  </picture>
-</a>
-<a href="https://x.com/MareDevi">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dock/x-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/dock/x-light.svg">
-    <img alt="X — @MareDevi" src="./assets/dock/x-dark.svg" width="24%">
-  </picture>
-</a>
-<a href="https://space.bilibili.com/374829160">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dock/bilibili-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/dock/bilibili-light.svg">
-    <img alt="Bilibili — MareDevi" src="./assets/dock/bilibili-dark.svg" width="24%">
-  </picture>
-</a>
-<a href="mailto:me@maredevi.moe">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dock/mail-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/dock/mail-light.svg">
-    <img alt="Mail — me@maredevi.moe" src="./assets/dock/mail-dark.svg" width="24%">
-  </picture>
-</a>
+<a href="https://www.maredevi.moe/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/blog-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/dock/blog-light.svg"><img alt="Blog — maredevi.moe" src="./assets/dock/blog-dark.svg" width="24%"></picture></a>
+<a href="https://x.com/MareDevi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/dock/x-light.svg"><img alt="X — @MareDevi" src="./assets/dock/x-dark.svg" width="24%"></picture></a>
+<a href="https://space.bilibili.com/374829160"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/bilibili-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/dock/bilibili-light.svg"><img alt="Bilibili — MareDevi" src="./assets/dock/bilibili-dark.svg" width="24%"></picture></a>
+<a href="mailto:me@maredevi.moe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dock/mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/dock/mail-light.svg"><img alt="Mail — me@maredevi.moe" src="./assets/dock/mail-dark.svg" width="24%"></picture></a>
 
 <br/><br/>
 
-<a href="https://github.com/MareDevi/bilibili-tui">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-bilibili-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/work-bilibili-light.svg">
-    <img alt="bilibili-tui — Terminal client for Bilibili" src="./assets/work-bilibili-dark.svg" width="49%">
-  </picture>
-</a>
+<a href="https://github.com/MareDevi/bilibili-tui"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-bilibili-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-bilibili-light.svg"><img alt="bilibili-tui — Terminal client for Bilibili" src="./assets/work-bilibili-dark.svg" width="49%"></picture></a>
 &nbsp;
-<a href="https://github.com/MareDevi/Astrolith">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-astrolith-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/work-astrolith-light.svg">
-    <img alt="Astrolith — Native desktop editor for Astro" src="./assets/work-astrolith-dark.svg" width="49%">
-  </picture>
-</a>
+<a href="https://github.com/MareDevi/Astrolith"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-astrolith-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-astrolith-light.svg"><img alt="Astrolith — Native desktop editor for Astro" src="./assets/work-astrolith-dark.svg" width="49%"></picture></a>
 
 <br/><br/>
 
