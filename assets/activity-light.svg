@@ -18,11 +18,11 @@
   <!-- Embedded right border summary -->
   <rect x="556" y="5" width="302" height="14" fill="#eff1f5"/>
   <text x="850" y="15.5" text-anchor="end" class="mono" font-size="10">
-    <tspan fill="#4c4f69" font-weight="600">1,417</tspan><tspan dx="4" fill="#8c8fa1">commits</tspan>
+    <tspan fill="#4c4f69" font-weight="600">1,418</tspan><tspan dx="4" fill="#8c8fa1">commits</tspan>
     <tspan dx="8" fill="#acb0be">·</tspan>
     <tspan dx="8" fill="#4c4f69" font-weight="600">160</tspan><tspan dx="4" fill="#8c8fa1">days</tspan>
     <tspan dx="8" fill="#acb0be">·</tspan>
-    <tspan dx="8" fill="#40a02b" font-weight="600">255★</tspan><tspan dx="4" fill="#8c8fa1">(21 repos)</tspan>
+    <tspan dx="8" fill="#40a02b" font-weight="600">255★</tspan><tspan dx="4" fill="#8c8fa1">(20 repos)</tspan>
   </text>
 
   <!-- Month labels -->
@@ -407,7 +407,7 @@
     <rect x="837.2" y="46.0" width="11.5" height="11.5" rx="2.5" fill="#badcdf"/>
 
   <!-- Bottom inside metadata -->
-  <text x="31.2" y="169" class="mono" font-size="9" fill="#8c8fa1">synced 2026-11-29 · github.com/MareDevi</text>
+  <text x="31.2" y="169" class="mono" font-size="9" fill="#8c8fa1">synced 2026-11-30 · github.com/MareDevi</text>
     <text x="732.7" y="169" text-anchor="end" class="mono" font-size="9" fill="#8c8fa1">less</text>
     <rect x="740.7" y="161" width="9.5" height="9.5" rx="2" fill="#e6e9ef"/>
     <rect x="753.7" y="161" width="9.5" height="9.5" rx="2" fill="#badcdf"/>
