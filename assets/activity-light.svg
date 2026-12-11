@@ -410,9 +410,10 @@
     <rect x="837.2" y="77.0" width="11.5" height="11.5" rx="2.5" fill="#badcdf"/>
     <rect x="837.2" y="92.5" width="11.5" height="11.5" rx="2.5" fill="#badcdf"/>
     <rect x="837.2" y="108.0" width="11.5" height="11.5" rx="2.5" fill="#badcdf"/>
+    <rect x="837.2" y="123.5" width="11.5" height="11.5" rx="2.5" fill="#e6e9ef" stroke="#ccd0da" stroke-width="0.6"/>
 
   <!-- Bottom inside metadata -->
-  <text x="31.2" y="169" class="mono" font-size="9" fill="#8c8fa1">synced 2026-12-10 · github.com/MareDevi</text>
+  <text x="31.2" y="169" class="mono" font-size="9" fill="#8c8fa1">synced 2026-12-11 · github.com/MareDevi</text>
     <text x="732.7" y="169" text-anchor="end" class="mono" font-size="9" fill="#8c8fa1">less</text>
     <rect x="740.7" y="161" width="9.5" height="9.5" rx="2" fill="#e6e9ef"/>
     <rect x="753.7" y="161" width="9.5" height="9.5" rx="2" fill="#badcdf"/>
