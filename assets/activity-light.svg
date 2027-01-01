@@ -38,6 +38,7 @@
     <text x="635.7" y="37" class="mono" font-size="9" fill="#8c8fa1">Oct</text>
     <text x="713.2" y="37" class="mono" font-size="9" fill="#8c8fa1">Nov</text>
     <text x="775.2" y="37" class="mono" font-size="9" fill="#8c8fa1">Dec</text>
+    <text x="837.2" y="37" class="mono" font-size="9" fill="#8c8fa1">Jan</text>
 
   <!-- Contribution cells -->
     <rect x="31.2" y="46.0" width="11.5" height="11.5" rx="2.5" fill="#e6e9ef" stroke="#ccd0da" stroke-width="0.6"/>
@@ -409,9 +410,10 @@
     <rect x="837.2" y="77.0" width="11.5" height="11.5" rx="2.5" fill="#42a8b0"/>
     <rect x="837.2" y="92.5" width="11.5" height="11.5" rx="2.5" fill="#82c4c9"/>
     <rect x="837.2" y="108.0" width="11.5" height="11.5" rx="2.5" fill="#82c4c9"/>
+    <rect x="837.2" y="123.5" width="11.5" height="11.5" rx="2.5" fill="#e6e9ef" stroke="#ccd0da" stroke-width="0.6"/>
 
   <!-- Bottom inside metadata -->
-  <text x="31.2" y="169" class="mono" font-size="9" fill="#8c8fa1">synced 2027-01-01 · github.com/MareDevi</text>
+  <text x="31.2" y="169" class="mono" font-size="9" fill="#8c8fa1">synced 2027-01-02 · github.com/MareDevi</text>
     <text x="732.7" y="169" text-anchor="end" class="mono" font-size="9" fill="#8c8fa1">less</text>
     <rect x="740.7" y="161" width="9.5" height="9.5" rx="2" fill="#e6e9ef"/>
     <rect x="753.7" y="161" width="9.5" height="9.5" rx="2" fill="#badcdf"/>
